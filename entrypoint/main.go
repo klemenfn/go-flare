@@ -203,6 +203,7 @@ func main() {
 		"--log-dir", os.Getenv("LOG_DIR"),
 		"--log-level", os.Getenv("LOG_LEVEL"),
 		"--network-id", os.Getenv("NETWORK_ID"),
+		"--http-allowed-hosts", os.Getenv("HTTP_ALLOWED_HOSTS"),
 	}
 	if extra := os.Getenv("EXTRA_ARGUMENTS"); extra != "" {
 		args = append(args, strings.Fields(extra)...)
